@@ -14,6 +14,16 @@ class RemindCursorRules < Formula
     end
   end
 
+  on_linux do
+    if Hardware::CPU.arm?
+      url "https://github.com/code-yeongyu/remind-cursor-rules/releases/download/v0.1.0/remind-cursor-rules_v0.1.0_linux_arm64.tar.gz"
+      sha256 "09a2cc466a4de0be33a807884e383acef407842add93a9aed673ac40a6c47f10"
+    else
+      url "https://github.com/code-yeongyu/remind-cursor-rules/releases/download/v0.1.0/remind-cursor-rules_v0.1.0_linux_amd64.tar.gz"
+      sha256 "a53840c84351addadd51a5bf9c39c7860e57a9ee847404cb95885c59489164be"
+    end
+  end
+
   def install
     bin.install "remind-cursor-rules"
   end
