@@ -1,9 +1,9 @@
 cask "doriterm" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.145"
-  sha256 arm:   "17e4485bc58fd7a62c843a85ec00749d37fb5f70b2b4ee65628b003209a20b19",
-         intel: "6e886c49fb2b7a59f4d9c84271265b77e519e515dc4ab7d5be689ef21b01fa69"
+  version "0.1.147"
+  sha256 arm:   "f8a864abe14e24d271e06a93a80b2a8476d6ccc6d2dd706d09bf0c4208d48b31",
+         intel: "9c53db440ce8e161888a8db314695dae2baf7597c8a075d61fb6b7280ffaa170"
 
   url "https://github.com/sisyphuslabs/doriterm/releases/download/v#{version}/Doriterm-#{version}-#{arch}.dmg"
   name "Doriterm"
