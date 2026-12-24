@@ -1,9 +1,9 @@
 cask "doriterm" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.149"
-  sha256 arm:   "c608c17ad637a34a26cf4fe8ce9c33e8a9ff5391d331fd887138453f310a36ca",
-         intel: "d9d72134ddaae9b4810d42bb5a8ef3d667d3f6f62f769f01fb1d1835faa07da5"
+  version "0.1.150"
+  sha256 arm:   "945274233fb875d951569a4ecc0a961a1c29e6d7d2023c146c5378a899d7b38d",
+         intel: "086ba2074352d19960e713f8f00e0ef08adb0ce8a02ab21e45e68ded891d1b53"
 
   url "https://github.com/sisyphuslabs/doriterm/releases/download/v#{version}/Doriterm-#{version}-#{arch}.dmg"
   name "Doriterm"
@@ -29,4 +29,6 @@ cask "doriterm" do
     "~/Library/Preferences/dev.omo.doriface.plist",
     "~/Library/Saved Application State/dev.omo.doriface.savedState",
   ]
+
+  caveats "If Doriterm is open, quit and reopen it to start the new version."
 end
